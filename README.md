@@ -1,12 +1,39 @@
-# React + Vite
+# 🌐 Marly Adel – Personal Portfolio  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Hi, I’m Marly Adel 👋**  
+A passionate **Front-End Developer** crafting modern, responsive, and visually stunning web experiences using the latest technologies.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔗 Live Demo  
+**[View Portfolio](https://marlyadel.github.io/Portfolio/)**  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 About the Project  
+This is my **personal portfolio website**, built to showcase my skills, projects, and experience in web development.  
+The website is **fully responsive** and optimized for both desktop and mobile devices.  
+
+---
+
+## 🛠️ Technologies Used  
+- **React.js** – UI development  
+- **Tailwind CSS** – Styling & responsive design  
+- **Framer Motion** – Smooth animations  
+- **JavaScript (ES6+)** – Interactivity  
+- **Vite** – Fast development environment  
+
+---
+
+## 🎯 Features  
+- Fully responsive design for all devices  
+- Smooth animations and transitions  
+- Projects section with live demos  
+- Dark & Light mode support  
+- View CV  
+
+---
+
+## 📬 Contact Me  
+- **Email:** [marlooadel1100@gmail.com](mailto:marlooadel1100@gmail.com)  
+- **LinkedIn:** [linkedin.com/in/marlyadel-frontend](https://linkedin.com/in/marlyadel-frontend)  
